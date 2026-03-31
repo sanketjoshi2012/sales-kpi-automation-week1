@@ -1,0 +1,11 @@
+deal_id,region,owner,status,deal_value,created_month
+1,DACH,Ana,won,12000,2026-01
+2,DACH,Ben,lost,8000,2026-01
+3,UKI,Ana,won,15000,2026-01
+4,US,Carl,won,22000,2026-02
+5,US,Ben,lost,7000,2026-02
+6,DACH,Ana,won,9000,2026-02
+7,UKI,Carl,won,17000,2026-03
+8,US,Ana,lost,6000,2026-03
+9,DACH,Ben,won,14000,2026-03
+10,UKI,Ben,won,11000,2026-03
